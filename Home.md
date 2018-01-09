@@ -56,7 +56,7 @@ GH|1/4|1/4|1/4|1/4
 
 **Atenção** Note que a matriz pode conter valores fracionários, este valores não devem ser arredondados.
 
-3. Agora, nós criamos matrizes iguais ao passo 1 representando todas as combinações possíveis de funções para as duplas (incluindo as que repetem funções já exercidas). Como há 4 duplas e 4 funções, criamos 4*3*2*1 = 24 combinações.
+3. Agora, nós criamos matrizes iguais ao passo 1 representando todas as combinações possíveis de funções para as duplas (incluindo as que repetem funções já exercidas). Como há 4 duplas e 4 funções, criamos 4\*3\*2\*1 = 24 combinações.
 
 Essas matrizes representam todas as possíveis combinações para a próxima rodada. Mas nós queremos a combinação que faça com que a matriz do passo 1 seja o mais parecida possível com a matriz do passo 2. Como fazer isso? Neste caso, testamos todas as matrizes.
 
